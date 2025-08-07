@@ -10,7 +10,10 @@
 		44E736C52E4432D100197BF5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 44E736C42E4432D100197BF5 /* Assets.xcassets */; };
 		44E736CB2E4432D100197BF5 /* friendly MessagesExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 44E736CA2E4432D100197BF5 /* friendly MessagesExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		44E736D02E4432D100197BF5 /* Messages.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 44E736CF2E4432D100197BF5 /* Messages.framework */; };
+		44E736E32E4432D300197BF5 /* EventKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 44E736E42E4432D300197BF5 /* EventKit.framework */; };
 		44E736D32E4432D100197BF5 /* MessagesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44E736D22E4432D100197BF5 /* MessagesViewController.swift */; };
+		44E736E52E4432D400197BF5 /* CalendarManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44E736E62E4432D400197BF5 /* CalendarManager.swift */; };
+		44E736E72E4432D400197BF5 /* BotMessageParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44E736E82E4432D400197BF5 /* BotMessageParser.swift */; };
 		44E736D62E4432D100197BF5 /* MainInterface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 44E736D42E4432D100197BF5 /* MainInterface.storyboard */; };
 		44E736D82E4432D200197BF5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 44E736D72E4432D200197BF5 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
@@ -44,7 +47,10 @@
 		44E736C42E4432D100197BF5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		44E736CA2E4432D100197BF5 /* friendly MessagesExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "friendly MessagesExtension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		44E736CF2E4432D100197BF5 /* Messages.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Messages.framework; path = System/Library/Frameworks/Messages.framework; sourceTree = SDKROOT; };
+		44E736E42E4432D300197BF5 /* EventKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKit.framework; path = System/Library/Frameworks/EventKit.framework; sourceTree = SDKROOT; };
 		44E736D22E4432D100197BF5 /* MessagesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesViewController.swift; sourceTree = "<group>"; };
+		44E736E62E4432D400197BF5 /* CalendarManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarManager.swift; sourceTree = "<group>"; };
+		44E736E82E4432D400197BF5 /* BotMessageParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BotMessageParser.swift; sourceTree = "<group>"; };
 		44E736D52E4432D100197BF5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/MainInterface.storyboard; sourceTree = "<group>"; };
 		44E736D72E4432D200197BF5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		44E736D92E4432D200197BF5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -56,6 +62,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				44E736D02E4432D100197BF5 /* Messages.framework in Frameworks */,
+				44E736E32E4432D300197BF5 /* EventKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -93,6 +100,7 @@
 			isa = PBXGroup;
 			children = (
 				44E736CF2E4432D100197BF5 /* Messages.framework */,
+				44E736E42E4432D300197BF5 /* EventKit.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -101,6 +109,8 @@
 			isa = PBXGroup;
 			children = (
 				44E736D22E4432D100197BF5 /* MessagesViewController.swift */,
+				44E736E62E4432D400197BF5 /* CalendarManager.swift */,
+				44E736E82E4432D400197BF5 /* BotMessageParser.swift */,
 				44E736D42E4432D100197BF5 /* MainInterface.storyboard */,
 				44E736D72E4432D200197BF5 /* Assets.xcassets */,
 				44E736D92E4432D200197BF5 /* Info.plist */,
@@ -208,6 +218,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				44E736D32E4432D100197BF5 /* MessagesViewController.swift in Sources */,
+				44E736E52E4432D400197BF5 /* CalendarManager.swift in Sources */,
+				44E736E72E4432D400197BF5 /* BotMessageParser.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

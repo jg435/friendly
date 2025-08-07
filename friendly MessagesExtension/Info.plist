@@ -9,5 +9,9 @@
 		<key>NSExtensionPointIdentifier</key>
 		<string>com.apple.message-payload-provider</string>
 	</dict>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Friendly needs access to your calendar to find available meeting times and suggest scheduling options.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Friendly needs full calendar access to check availability and suggest optimal meeting times for group scheduling.</string>
 </dict>
 </plist>
